@@ -197,9 +197,12 @@ bookmark:
     faviconAlt: arena_d.png
 
   - category: Dev
-  - name: StackOverflow
-    url: https://stackoverflow.com
-    favicon: stackoverflow.png
+  # - name: StackOverflow
+  #   url: https://stackoverflow.com
+  #   favicon: stackoverflow.png
+  - name: MDN
+    url: https://developer.mozilla.org/zh-CN/
+    favicon: mdn.png
   - name: Hugging Face
     url: https://huggingface.co/
     favicon: huggingface.png
@@ -350,7 +353,7 @@ bookmark:
   - name: Markdown
     url: https://markdownlivepreview.com/
     favicon: markdown.png
-  - name: Yacd-meta
+  - name: yacd-meta
     url: https://yacd.metacubex.one/#/proxies
     favicon: yacd.png
   - name: Speedtest
@@ -425,12 +428,13 @@ bookmark:
   - name: PixFix
     url: https://zh.pixfix.com
     favicon: pixfix.png
-  - name: waifu2x
-    url: https://www.waifu2x.net/index.zh-CN.html
+  # - name: waifu2x
+  #   url: https://www.waifu2x.net/index.zh-CN.html
   # - name: TinyPNG
   # url: https://tinypng.com
-  - name: PhotoFun
-    url: https://www.photofun.cn/compress/
+  - name: Squoosh
+    url: https://squoosh.app/
+    favicon: squoosh.png
   - name: Watermark
     url: https://watermark.yycc.dev/ # https://github.com/funnyzak/watermark
   - name: Forensically
